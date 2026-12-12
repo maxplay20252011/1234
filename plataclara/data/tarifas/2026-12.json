@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": "2026-12",
+  "publishedAt": "2026-12-12",
+  "validFrom": "2026-12-01",
+  "validTo": "2026-12-31",
+  "source": { "name": "DATOS DE EJEMPLO — reemplazar por precios públicos relevados de los sitios de cada proveedor", "url": null, "retrievedAt": null },
+  "status": "to_verify",
+  "verifiedBy": null,
+  "note": "Solo informativo. La app no contrata ni intermedia seguros ni servicios.",
+  "items": [
+    { "id": "ej-cel-a", "category": "celular", "provider": "EJEMPLO Proveedor A", "plan": "Plan 20 GB (ejemplo)", "monthlyMinor": 1500000, "conditions": "Ejemplo", "asOf": "2026-12-01", "sourceUrl": null },
+    { "id": "ej-cel-b", "category": "celular", "provider": "EJEMPLO Proveedor B", "plan": "Plan 30 GB (ejemplo)", "monthlyMinor": 1200000, "conditions": "Ejemplo", "asOf": "2026-12-01", "sourceUrl": null },
+    { "id": "ej-int-a", "category": "internet", "provider": "EJEMPLO Proveedor C", "plan": "Fibra 300 Mb (ejemplo)", "monthlyMinor": 2500000, "conditions": "Ejemplo", "asOf": "2026-12-01", "sourceUrl": null }
+  ]
+}

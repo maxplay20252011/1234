@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": "2026-12",
+  "publishedAt": "2026-12-12",
+  "validFrom": "2026-01-01",
+  "validTo": "2026-12-31",
+  "source": { "name": "INDEC — IPC nivel general (pendiente de carga y verificación)", "url": "https://www.indec.gob.ar", "retrievedAt": null },
+  "status": "to_verify",
+  "verifiedBy": null,
+  "note": "VACÍO a propósito: no se inventan datos de inflación. Cargar la variación mensual oficial en items: { \"month\": \"2026-01\", \"momPct\": 0.0 }. Mientras esté vacío, el simulador pide una inflación supuesta al usuario y lo aclara.",
+  "items": []
+}

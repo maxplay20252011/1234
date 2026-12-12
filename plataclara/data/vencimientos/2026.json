@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": "2026-12",
+  "publishedAt": "2026-12-12",
+  "validFrom": "2026-01-01",
+  "validTo": "2027-12-31",
+  "source": { "name": "Calendario impositivo de ARCA — REGLAS DE EJEMPLO sin verificar", "url": "https://www.arca.gob.ar", "retrievedAt": null },
+  "status": "to_verify",
+  "verifiedBy": null,
+  "note": "Las reglas (día del mes, mes, días por terminación de CUIT) son EJEMPLOS para probar el motor. Cada fecha debe confirmarse contra el calendario oficial de ARCA antes de usarla. Si cae en día no hábil, la app la corre al siguiente día hábil.",
+  "items": [
+    {
+      "id": "monotributo-cuota",
+      "name": "Pago mensual de Monotributo",
+      "description": "Cuota mensual del Monotributo (impositivo + aportes). Confirmá el día en el calendario de ARCA.",
+      "profiles": ["monotributista"],
+      "link": "https://www.arca.gob.ar",
+      "rule": { "type": "monthly_day", "day": 20 }
+    },
+    {
+      "id": "monotributo-recategorizacion",
+      "name": "Recategorización de Monotributo",
+      "description": "Revisión semestral de tu categoría según ingresos de los últimos 12 meses. Confirmá las fechas en ARCA.",
+      "profiles": ["monotributista"],
+      "link": "https://www.arca.gob.ar",
+      "rule": { "type": "fixed_dates", "dates": ["01-20", "07-20"] }
+    },
+    {
+      "id": "autonomos-aportes",
+      "name": "Aportes de autónomos",
+      "description": "Aporte mensual al régimen de autónomos. El día depende de la terminación de tu CUIT.",
+      "profiles": ["autonomo"],
+      "link": "https://www.arca.gob.ar",
+      "rule": { "type": "monthly_by_cuit", "days": { "0": 5, "1": 5, "2": 6, "3": 6, "4": 7, "5": 7, "6": 8, "7": 8, "8": 9, "9": 9 } }
+    },
+    {
+      "id": "iva-mensual",
+      "name": "Declaración y pago de IVA",
+      "description": "Vencimiento mensual de IVA. El día depende de la terminación de tu CUIT.",
+      "profiles": ["autonomo"],
+      "link": "https://www.arca.gob.ar",
+      "rule": { "type": "monthly_by_cuit", "days": { "0": 18, "1": 18, "2": 19, "3": 19, "4": 20, "5": 20, "6": 21, "7": 21, "8": 22, "9": 22 } }
+    },
+    {
+      "id": "ddjj-ganancias-bienes-personales",
+      "name": "Declaración jurada anual de Ganancias y Bienes Personales",
+      "description": "Presentación y pago anual. El día depende de la terminación de tu CUIT. Aplica solo si estás alcanzado.",
+      "profiles": ["empleado", "autonomo", "jubilado", "estudiante"],
+      "link": "https://www.arca.gob.ar",
+      "rule": { "type": "annual_by_cuit", "month": 6, "days": { "0": 10, "1": 10, "2": 11, "3": 11, "4": 12, "5": 12, "6": 13, "7": 13, "8": 14, "9": 14 } }
+    }
+  ]
+}

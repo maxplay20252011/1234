@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": "2026-12",
+  "publishedAt": "2026-12-12",
+  "validFrom": "2026-12-01",
+  "validTo": "2026-12-31",
+  "source": { "name": "DATOS DE EJEMPLO — reemplazar por tasas reales (BCRA / sitios de cada entidad / CAFCI)", "url": null, "retrievedAt": null },
+  "status": "to_verify",
+  "verifiedBy": null,
+  "note": "Tasas de ejemplo. No representan ninguna oferta real.",
+  "items": [
+    { "id": "ej-pf-30", "kind": "plazo_fijo", "issuer": "EJEMPLO Banco Ejemplo", "name": "Plazo fijo tradicional 30 días (ejemplo)", "tnaPct": 30, "compounding": "simple", "minDays": 30, "asOf": "2026-12-01" },
+    { "id": "ej-fci-mm", "kind": "fci_money_market", "issuer": "EJEMPLO Fondo Ejemplo", "name": "FCI money market (ejemplo)", "tnaPct": 28, "compounding": "diaria", "minDays": null, "asOf": "2026-12-01" },
+    { "id": "ej-cuenta-rem", "kind": "cuenta_remunerada", "issuer": "EJEMPLO Billetera Ejemplo", "name": "Cuenta remunerada (ejemplo)", "tnaPct": 25, "compounding": "diaria", "minDays": null, "asOf": "2026-12-01" }
+  ]
+}

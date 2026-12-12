@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "PlataClara",
+    "slug": "plataclara",
+    "scheme": "plataclara",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.plataclara.app",
+      "infoPlist": {
+        "NSFaceIDUsageDescription": "Usamos Face ID para que solo vos puedas abrir PlataClara."
+      }
+    },
+    "android": {
+      "package": "com.plataclara.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#F4A259",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "plugins": [
+      "expo-router",
+      ["expo-sqlite", { "useSQLCipher": true }],
+      "expo-secure-store",
+      ["expo-local-authentication", { "faceIDPermission": "Usamos Face ID para que solo vos puedas abrir PlataClara." }],
+      "expo-notifications"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
